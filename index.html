@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salma Atiba | Personal CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav id="home">
+        <a class="logo" href="#home">Salma.</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="intro">
+            <p class="welcome">Hello, I'm</p>
+            <h1>Salma Atiba</h1>
+            <p class="subtitle">Computer Science Student</p>
+            <a class="contact-button" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="profile">
+            <div class="circle">SA</div>
+            <span class="star star1">&#10022;</span>
+            <span class="star star2">&#10022;</span>
+            <span class="star star3">&#10023;</span>
+        </div>
+
+        <div class="decoration"></div>
+    </header>
+
+    <main>
+
+        <!-- About me -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science student at Shaqraa University.
+                I am interested in programming and web development.
+                I enjoy learning new technologies and working on
+                university projects.
+            </p>
+
+            <button onclick="showGoal()">My Career Goal</button>
+
+            <p id="careerGoal" style="display: none;">
+                My goal is to improve my programming skills, gain
+                practical experience in software development, and
+                build a successful career in computer science.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-box">
+                <h3>Bachelor's Degree in Computer Science</h3>
+                <p>Shaqraa University</p>
+                <p class="date">2024 - Present</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="skills-container">
+                <div class="skill-box">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>HTML &amp; CSS</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>SQL &amp; MySQL</li>
+                        <li>Data Structures</li>
+                        <li>OOP</li>
+                    </ul>
+                </div>
+
+                <div class="skill-box">
+                    <h3>Personal Skills</h3>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Communication</li>
+                        <li>Time Management</li>
+                        <li>Problem Solving</li>
+                        <li>Presentation Skills</li>
+                        <li>Attention to Detail</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- University projects -->
+        <section id="projects">
+            <h2>Academic Projects</h2>
+
+            <div class="projects-container">
+
+                <div class="project">
+                    <span class="project-number">01</span>
+                    <h3>Flight Reservation System</h3>
+                    <p>Python &amp; Data Structures</p>
+
+                    <button onclick="showDetails('project1', this)">
+                        View Details +
+                    </button>
+
+                    <p id="project1" style="display: none;">
+                        A group project that allows users to search
+                        for flights, book tickets and manage
+                        reservations using Python and OOP.
+                    </p>
+                </div>
+
+                <div class="project">
+                    <span class="project-number">02</span>
+                    <h3>AI Sudoku Solver</h3>
+                    <p>Artificial Intelligence</p>
+
+                    <button onclick="showDetails('project2', this)">
+                        View Details +
+                    </button>
+
+                    <p id="project2" style="display: none;">
+                        A group project that uses heuristic algorithms
+                        to solve Sudoku puzzles. My contribution
+                        focused on presentation design and content
+                        organization.
+                    </p>
+                </div>
+
+                <div class="project">
+                    <span class="project-number">03</span>
+                    <h3>Parking Lot Tracker</h3>
+                    <p>Python &amp; MySQL</p>
+
+                    <button onclick="showDetails('project3', this)">
+                        View Details +
+                    </button>
+
+                    <p id="project3" style="display: none;">
+                        A database project for managing parking spaces,
+                        customer information and reservations.
+                    </p>
+                </div>
+
+                <div class="project">
+                    <span class="project-number">04</span>
+                    <h3>Shortest Path Algorithms</h3>
+                    <p>Java &amp; Algorithms</p>
+
+                    <button onclick="showDetails('project4', this)">
+                        View Details +
+                    </button>
+
+                    <p id="project4" style="display: none;">
+                        An academic project focused on implementing
+                        and comparing shortest path algorithms
+                        in graphs.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact information -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>You can contact me through my email.</p>
+            <a href="mailto:salmaatiba987@gmail.com">
+                salmaatiba987@gmail.com
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Salma Atiba</p>
+        <a href="#home">Back to Top &uarr;</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
